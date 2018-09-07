@@ -96,7 +96,7 @@ Superior the pst file you created so you can substance it.
 
 If you assigned a word to the Outlook mail file (.pst), begin the secret > OK.
 
-Opt to meaning the email into your Role 365 box (in the information, the Role 365 mailbox is named Jakob@onmicrosoft.com). Decide Terminate.
+Opt to meaning the email into your Role 365 box (in the information, the Role 365 mailbox is named 
 
 Prefer Completion to alien the Outlook pst file to your Role 365 box.
 
